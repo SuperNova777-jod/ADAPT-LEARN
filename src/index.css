@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 25% 97%;
+    --foreground: 210 50% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 50% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 50% 10%;
+
+    --primary: 200 60% 32%;
+    --primary-foreground: 180 40% 98%;
+
+    --secondary: 175 45% 46%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 20% 93%;
+    --muted-foreground: 210 15% 45%;
+
+    --accent: 174 50% 55%;
+    --accent-foreground: 210 50% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 200 60% 32%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 210 60% 14%;
+    --sidebar-foreground: 200 20% 85%;
+    --sidebar-primary: 174 50% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 50% 20%;
+    --sidebar-accent-foreground: 200 20% 90%;
+    --sidebar-border: 210 40% 22%;
+    --sidebar-ring: 174 50% 55%;
+
+    --success: 160 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 90% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 200 80% 50%;
+    --info-foreground: 0 0% 100%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(200, 60%, 32%), hsl(174, 50%, 55%));
+    --gradient-card: linear-gradient(135deg, hsl(210, 60%, 14%), hsl(200, 60%, 32%));
+
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .dark {
+    --background: 210 60% 6%;
+    --foreground: 200 20% 90%;
+    --card: 210 50% 10%;
+    --card-foreground: 200 20% 90%;
+    --popover: 210 50% 10%;
+    --popover-foreground: 200 20% 90%;
+    --primary: 174 50% 55%;
+    --primary-foreground: 210 60% 6%;
+    --secondary: 200 60% 32%;
+    --secondary-foreground: 200 20% 90%;
+    --muted: 210 40% 15%;
+    --muted-foreground: 210 15% 55%;
+    --accent: 174 50% 55%;
+    --accent-foreground: 210 60% 6%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 210 30% 18%;
+    --input: 210 30% 18%;
+    --ring: 174 50% 55%;
+    --sidebar-background: 210 60% 6%;
+    --sidebar-foreground: 200 20% 85%;
+    --sidebar-primary: 174 50% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 50% 12%;
+    --sidebar-accent-foreground: 200 20% 90%;
+    --sidebar-border: 210 40% 14%;
+    --sidebar-ring: 174 50% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Syne', sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-sm border border-border/50;
+  }
+}
